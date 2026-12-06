@@ -1,0 +1,21 @@
+{
+  "name": "apple-ui",
+  "displayName": "Apple UI Design System",
+  "version": "1.0.0",
+  "description": "全局 Apple 界面风格插件：每当生成 App、网页、仪表盘或交互原型时，默认采用 Apple Human Interface Guidelines（macOS / iOS / Apple.com）设计语言、材质、排版与交互规范。",
+  "author": {
+    "name": "MeliodasYa",
+    "url": "https://github.com/MeliodasYa"
+  },
+  "homepage": "https://github.com/MeliodasYa/antigravity-apple-ui",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MeliodasYa/antigravity-apple-ui.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我做一个 Apple 风格的桌面端效率工具 Web App",
+    "设计一个 iOS 风格的分屏备忘录与待办移动端页面",
+    "生成一个 Apple.com 风格的产品发布介绍与 Bento 特性页"
+  ]
+}
